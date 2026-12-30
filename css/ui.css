@@ -287,7 +287,7 @@ kbd{display:inline-flex;align-items:center;justify-content:center;min-width:calc
 .is-landscape .scr-end>.pic::after{background:linear-gradient(90deg,rgba(9,8,10,.93) 18%,rgba(9,8,10,.74) 40%,rgba(9,8,10,.12) 62%,transparent)!important}.is-landscape .roll-in{margin:0;width:min(47%,calc(520*var(--u)))}.is-landscape .scr-end>.go{justify-content:flex-start}.is-portrait .scr-end>.pic{bottom:39%;background-position:50% 100%}.is-portrait .scr-end>.pic::after{background:linear-gradient(rgba(9,8,10,.3),transparent 30%,transparent 70%,rgba(12,10,9,.6) 87%,var(--film))!important}.is-portrait .scr-end .roll{margin-top:calc(47*var(--vh))}
 
 /* ---------- nothing came ---------- */
-.plain-col{margin:auto 0;width:min(100%,calc(430*var(--u)));display:flex;flex-direction:column;align-items:flex-start;gap:calc(14*var(--u))}.plain-col h2{font:400 calc(39*var(--u))/1.05 var(--rome)}.plain-col .go{margin-left:calc(5*var(--u))}.is-portrait .plain-col{margin:auto 0 0}
+.plain-col{margin:auto 0;width:min(100%,calc(430*var(--u)));display:flex;flex-direction:column;align-items:flex-start;gap:calc(14*var(--u))}.plain-col h2{font:400 calc(39*var(--u))/1.05 var(--rome)}.plain-col .go{margin-left:calc(5*var(--u))}.is-portrait .plain-col{margin:auto 0 0}.tech{font:500 max(12px,calc(11*var(--u)))/1.4 var(--text);opacity:.72;margin-top:calc(10*var(--u));max-width:calc(420*var(--u));overflow-wrap:anywhere;user-select:text}
 /* how hard: three stills of one film */
 .level{margin:auto;justify-content:center;width:min(100%,calc(860*var(--u)));display:flex;flex-direction:column;align-items:center;gap:calc(12*var(--u))}.level h2{font:400 calc(34*var(--u))/1.05 var(--rome)}
 .takes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(12*var(--u));width:100%}
