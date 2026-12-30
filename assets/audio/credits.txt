@@ -1,0 +1,156 @@
+SOUND AND MUSIC OF «ГРОМ НАД РИМОМ»: THIRD-PARTY MATERIAL
+
+The songs of the six chapters, of the menu and of the arena are original: composed and played note by note by tools/songs with the band of
+tools/audio_band.py. Every effect is cut, bent and layered by tools/sfx_arms.py, tools/sfx_foes.py and tools/sfx_places.py (a few still by
+tools/audio_sfx.py). The recordings below are raw material. Everything is CC0 1.0 (public domain dedication): no credit is required, it is
+given with pleasure. The voices are described at the end.
+
+INSTRUMENTS OF THE BAND (CC0 1.0; LICENSE file read in each repository)
+- Black And Green Guitars, Karoryfer Samples (direct-input guitars): https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+- Emilyguitar, Karoryfer Samples: https://github.com/sfzinstruments/karoryfer.emilyguitar
+- Growlybass, Karoryfer Samples: https://github.com/sfzinstruments/karoryfer.growlybass
+- Big Rusty Drums, Karoryfer Samples: https://github.com/sfzinstruments/karoryfer.big-rusty-drums
+- War Tuba, Karoryfer Samples: https://github.com/sfzinstruments/karoryfer.war-tuba
+- VS Chamber Orchestra: Community Edition, Versilian Studios (brass, oboe, strings, timpani, percussion; percussion also in effects): https://github.com/sgossner/VSCO-2-CE
+- Versilian Community Sample Library (organ, harp, psaltery, anvil, claps, gong, frame drum, cymbals, slit drum): https://github.com/sgossner/VCSL
+Rooms, choirs, bagpipe and machines are synthesised. The sound of the amplifiers was measured with tools that are no part of the game.
+
+EFFECTS (CC0 1.0; OpenGameArt entries, taken from the copies at https://github.com/zuujis-cc0)
+- 100 CC0 metal and wood SFX, rubberduck: https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+- 100 CC0 SFX #2, rubberduck: https://opengameart.org/content/100-cc0-sfx-2
+- 100 CC0 SFX, rubberduck: https://opengameart.org/content/100-cc0-sfx
+- 15 vocal male strain/hurt/pain/jump sounds, qubodup: https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds
+- 20 Sword Sound Effects (Attacks and Clashes), StarNinjas: https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+- 202 More Sound Effects, OwlishMedia: https://opengameart.org/content/202-more-sound-effects
+- 27 Metal Audio Samples (SFX), blacklodgegames: https://opengameart.org/content/27-metal-audio-samples-sfx
+- 31 pings and metal filing sounds, bart: https://opengameart.org/content/31-pings-and-metal-filing-sounds
+- 33 metal clang sounds from cast iron pans, bart: https://opengameart.org/content/33-metal-clang-sounds-cast-iron-pans
+- 35 wooden cracks/hits/destructions, qubodup: https://opengameart.org/content/35-wooden-crackshitsdestructions
+- 37 hits/punches, qubodup: https://opengameart.org/content/37-hitspunches
+- 40 CC0 water / splash / slime SFX, rubberduck: https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+- 42 Snow and Gravel Footsteps, qubodup: https://opengameart.org/content/42-snow-and-gravel-footsteps
+- 7 Eating Crunches, StarNinjas: https://opengameart.org/content/7-eating-crunches
+- 75 CC0 breaking / falling / hit sfx, rubberduck: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+- 80 CC0 RPG SFX, rubberduck: https://opengameart.org/content/80-cc0-rpg-sfx
+- Action sounds, pauliuw: https://opengameart.org/content/action-sounds
+- Applause in a large hall or church, eXpl0it3r: https://opengameart.org/content/applause-in-a-large-hall-or-church
+- Baby Animals - Sounds Pack, Technopeasant: https://opengameart.org/content/baby-animals-sounds-pack
+- Battle at sea, Thimras: https://opengameart.org/content/battle-at-sea
+- Bear Growls, AntumDeluge: https://opengameart.org/content/bear-growls
+- Big scary troll sounds, Darsycho: https://opengameart.org/content/big-scary-troll-sounds
+- Bones rattle, congusbongus: https://opengameart.org/content/bones-rattle
+- Bowling Ball Rolling, qubodup: https://opengameart.org/content/bowling-ball-rolling
+- Breaking Rock, themightyglider: https://opengameart.org/content/breaking-rock
+- Catching fire, themightyglider: https://opengameart.org/content/catching-fire
+- Cave In, StarNinjas: https://opengameart.org/content/cave-in
+- CC0 Deep Monster Roar, trazzz123: https://opengameart.org/content/cc0-deep-monster-roar
+- Chain winch sounds, bart: https://opengameart.org/content/chain-winch-sounds
+- Cheers, Nocturnal_Vanguard: https://opengameart.org/content/cheers-0
+- Chunky Explosion, Joth: https://opengameart.org/content/chunky-explosion
+- Coin Drop, Vinrax: https://opengameart.org/content/coin-drop
+- Creepy Incoherent Chanting, OwlishMedia: https://opengameart.org/content/creepy-incoherent-chanting
+- Crowd Shouting/Speaking Ambience, StarNinjas: https://opengameart.org/content/crowd-shoutingspeaking-ambience
+- Deep Bone Crack/Break SFX, Zane Little Music: https://opengameart.org/content/deep-bone-crackbreak-sfx
+- Dog Snarl Grunt Grumble, qubodup: https://opengameart.org/content/dog-snarl-grunt-grumble
+- Dog sounds, pauliuw: https://opengameart.org/content/dog-sounds
+- Door open, door close, qubodup: https://opengameart.org/content/door-open-door-close
+- Electric Buzz, themightyglider: https://opengameart.org/content/electric-buzz
+- Electricity Game Sound Pack, faxcorp: https://opengameart.org/content/electricity-game-sound-pack
+- Electricity Sound Effects, BMacZero: https://opengameart.org/content/electricity-sound-effects-0
+- Fantasy Accessory SFX Library, Vehicle: https://opengameart.org/content/fantasy-accessory-sfx-library
+- Fantasy Weapons and Apparel SFX Library, Vehicle: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+- Fantozzi's Footsteps (Grass/Sand & Stone), qubodup: https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+- Fire Crackling, AntumDeluge: https://opengameart.org/content/fire-crackling
+- Flare ignition, qubodup: https://opengameart.org/content/flare-ignition
+- Footsteps Leather, Cloth, Armor, HaelDB: https://opengameart.org/content/footsteps-leather-cloth-armor
+- Gorilla Sounds, AntumDeluge: https://opengameart.org/content/gorilla-sounds
+- growl, OpenGameArt: https://opengameart.org/content/growl
+- Gun Reload Sound Effects, BMacZero: https://opengameart.org/content/gun-reload-sound-effects
+- Gun reload sounds, SpringySpringo: https://opengameart.org/content/gun-reload-sounds
+- Gunshots, kurt: https://opengameart.org/content/gunshots
+- Heartbeat (single sound), qubodup: https://opengameart.org/content/heartbeat-single-sound
+- Hit sounds, pauliuw: https://opengameart.org/content/hit-sounds
+- Horse Trotting, EZduzziteh: https://opengameart.org/content/horse-trotting
+- Ice breaking/shattering, IgnasD: https://opengameart.org/content/ice-breakingshattering
+- Impact Sounds, Kenney: https://kenney.nl/assets/impact-sounds
+- Impact, qubodup: https://opengameart.org/content/impact
+- Iron Door, themightyglider: https://opengameart.org/content/iron-door
+- Large Wings Flap, AntumDeluge: https://opengameart.org/content/large-wings-flap
+- Liquid Bottle Drink Set, qubodup: https://opengameart.org/content/liquid-bottle-drink-set
+- Male Grunt/Yelling sounds, HaelDB: https://opengameart.org/content/male-gruntyelling-sounds
+- Mechanical Sounds, BMacZero: https://opengameart.org/content/mechanical-sounds
+- Medieval sound effects - Weapon impacts, MedicineStorm: https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+- Medieval sound effects - Weapon Textures, MedicineStorm: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+- Metal Clang Explosions Zing, qubodup: https://opengameart.org/content/metal-clang-explosions-zing
+- Metal clang sounds, bart: https://opengameart.org/content/metal-clang-sounds
+- Metal footsteps on concrete, Thimras: https://opengameart.org/content/metal-footsteps-on-concrete
+- Metal Impact Sounds, BMacZero: https://opengameart.org/content/metal-impact-sounds
+- Misc SFX Pack, Timopy: https://opengameart.org/content/misc-sfx-pack
+- Monster or beast sounds, pauliuw: https://opengameart.org/content/monster-or-beast-sounds
+- Monster snarls, Darsycho: https://opengameart.org/content/monster-snarls
+- Moving Boulder, themightyglider: https://opengameart.org/content/moving-boulder
+- orc voice, Tim Rockk: https://opengameart.org/content/orc-voice
+- Punch, qubodup: https://opengameart.org/content/punch
+- Rain (loopable), Ylmir: https://opengameart.org/content/rain-loopable
+- Rain + Long Thunder, WuxiaScrub: https://opengameart.org/content/rain-long-thunder
+- Sack of Gold, Amarikah: https://opengameart.org/content/sack-of-gold
+- Scrapes, AntumDeluge: https://opengameart.org/content/scrapes
+- Shotgun Reload Sound effects, zer0_sol: https://opengameart.org/content/shotgun-reload-sound-effects
+- Simple Fuse Sound, themightyglider: https://opengameart.org/content/simple-fuse-sound
+- Sound Effects Pack, OwlishMedia: https://opengameart.org/content/sound-effects-pack
+- Steam release sounds, bart: https://opengameart.org/content/steam-release-sounds
+- Stone Door, bonebrah: https://opengameart.org/content/stone-door
+- Swish - bamboo stick weapon swhoshes, qubodup: https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes
+- Swishes Sound Pack, artisticdude: https://opengameart.org/content/swishes-sound-pack
+- T-rex Calls, CaveboyTup: https://opengameart.org/content/t-rex-calls
+- The Free Firearm Sound Library, bart: https://opengameart.org/content/the-free-firearm-sound-library
+- Thwack Sounds, AntumDeluge: https://opengameart.org/content/thwack-sounds
+- Tiny Naval Battle Sounds Set, qubodup: https://opengameart.org/content/tiny-naval-battle-sounds-set
+- Toy Double Barrel Shotgun Sounds, JumboSizedFish: https://opengameart.org/content/toy-double-barrel-shotgun-sounds
+- Tree Creaking, AntumDeluge: https://opengameart.org/content/tree-creaking
+- Undead Moans, AntumDeluge: https://opengameart.org/content/undead-moans
+- Various Sound Effects, laleksic: https://opengameart.org/content/various-sound-effects
+- Voice Clip Pack - Male Adventurer RPG, wolfwoot: https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg
+- Wolf Monster Sound, CaveboyTup: https://opengameart.org/content/wolf-monster-sound
+
+RECORDINGS FROM FREESOUND (CC0 1.0; numbers are https://freesound.org/s/<number>/), taken from the clips of ESC-50 whose own licence is CC0
+(https://github.com/karolpiczak/ESC-50) and from the rows of https://github.com/AntumMT/mod-sounds that say CC0:
+- ahill86 207124; akame 156227; audione 108160; bajko 399656; Bobby Beck 32318; chrscrwfrd18 156993, 156999; cidchili 54961; daveincamas 161519;
+  davidmenke 231762; felix.blume 136288, 163727, 213915; Filipe Chagas 91912; FlashTrauma 398283; harleto 207116; Heigh-hoo 30226; InDaHouse20 114587;
+  ipears1 118072; Jace 155312; JohnsonBrandEditing 244310; Josh74000MC 475094; JuveriSetila 514133; kijjaz 144891; kyles 51805; Ligidium 192236;
+  LittleBigSounds 163459; lolamadeus 194899; lwdickens 263490, 263491; magnus589 184575; mcroce 234335; MentalSanityOff 218304; Mewsel 208030;
+  morosopher 191497; nfrae 100032; nickrave 112557; nigelcoop 75162; Pierre Grandjean 203128; polipa 117271; Q.K. 56233; qubodup 183992;
+  raoul_slayer 101296; rickyjezz 122104; RutgerMuller 155858; soundmary 117630; stijnjobse 103401; studiomandragore 401628; Suprasummun 180977;
+  tcrocker68 235593; UncleSigmund 30709; UnderlinedDesigns 191687; zeshoog 59513; bears: U.S. Fish & Wildlife Service (public domain);
+  JosephSardin 177253; ivolipa 328730; foxen10 149024; madklown 184503; 0_ciz 475480; killyourpepe 395192; J0ck0 (gorilla); Julien Matthey (fire);
+  16FThumaF (fire); Under7dude 163445; vibe_crc 50625, 51433.
+
+SURROUNDINGS OF THE SIX CHAPTERS (beds, wind, rain, thunder, fires, animals, ships, gates, the dead public): tools/sfx_places.py
+All CC0 1.0 or public domain; numbers are recordings at https://freesound.org/s/<number>/, taken from the copies in the named repositories.
+- ESC-50, the CC0 clips only (https://github.com/karolpiczak/ESC-50): SoundCollectah 158476, lucaslara 154439, eliasheuninck 29532, klangfabrik 117773, jsbarrett 200334, Everard 17808, Q.K. 56234, nigelcoop 75162, Filipe Chagas 91912, bonehead 66637, scarfield 52001, sagetyrtle 36164, payattention 81001, kyles 51805, stijnjobse 103401, raoul_slayer 101296, Swoboman87 108451, tuberatanka 110011, E-Audio 118624, Eneasz 119459, Sempoo 123896, UncleSigmund 138344, kijjaz 144891, Zabuhailo 146965, PickleJones 151079, Jace 155312, akame 156227, kingsrow 182369, toiletrolltube 183882, felix.blume 187549, pepv 188287, Ligidium 192236
+- https://github.com/reneodlt/civitas: SpliceSound 260123, laughatlantic 528067, barkenov 640651, nednednerb 38249, Snapper4298 166703, Lydmakeren 510917, nigelcoop 73497, Weak_Hero 612856, Breviceps 465697, Anthousai 398734, thegoosington 454842, mhtaylor67 236980; crowd roar, crows and seagulls as listed in its CREDITS.md
+- https://github.com/lucid-lake/velia: guyburns 464798, tbsound101 487541, TRP 572429, myLoop 852108, _earthbound_ 57280, GeorgeHopkins 448975, Rmutt 145721, fennelliott 347837, qubodup 861827; geese and gulls as listed in its ATTRIBUTION.md (public domain, National Park Service, and CC0)
+- https://github.com/twarogowski/dragon-game: audiosmedia 243519, jakobhandersen 73257, misjoc 400590, Vesperia94 403057, AlanCat 389302, shastrocks 182119
+- https://github.com/ontola/warp-game-engine: itmightgetloud 829453, 829455, 829456, Sandermotions 494362, magician5 124022 and JohnsonBrandEditing (screaming crowd)
+- https://github.com/theoreaves/football, https://github.com/quadpunk/Midibeat, https://github.com/iieo/synthetic-instruments (crowd shouts from Freesound, CC0): shouts of small and large crowds
+- https://github.com/AntumMT/mod-sounds: JosephSardin 177253, 16FThumaF 499032, mikewest 414342, Ian Davies 434330, Julien Matthey 105016, Stephan (pdsounds.org)
+- https://github.com/rafaelmardojai/blanket: Falcet 439365. https://github.com/funcoder/omarchy-ambient: felix.blume 476672, richwise 466241, RutgerMuller 158689
+- https://github.com/RinvalAi/brown-noise-library: Quiet forest, Wind in the trees (Wikimedia Commons, CC0)
+- https://github.com/aprxl/salient: Sojan 353233, Joseph Sardin (BigSoundBank 3346). https://github.com/djeada/Standard-of-Iron: Nicholas A. Judy, The Designer's Choice UCS Collection (doors, water)
+- OpenGameArt and Kenney, as in the list of effects above, and Misc SFX Pack, Timopy (https://opengameart.org/content/misc-sfx-pack); VS Chamber Orchestra: Community Edition (the far horn)
+No voice of the crowd says a word: what could be understood runs backwards, lies over itself and is only a murmur.
+
+VOICES: MACHINE-GENERATED SPEECH
+Every spoken word in the game (the hero, the «Переводчик», Jupiter, the centurions) was generated by a computer. Nobody was recorded or imitated for the game, no voice was cloned, and none of the
+characters stands for a real person: each is a mixture of several preset styles of the model below, different for every mood, and so a voice that belongs to nobody. The texts, the Latin included,
+are ours; tools/audio_voice.py casts the takes and makes the four characters out of the bare speech.
+- Supertonic 3, Copyright (c) 2025-2026 Supertone Inc. Sample code: MIT License. Model: BigScience Open RAIL-M License, under which
+  the licensor claims no rights in the output; its use restrictions apply, among them that machine-generated content is declared as such: hereby done, here and on the page «Об игре».
+  https://github.com/supertone-inc/supertonic   https://huggingface.co/Supertone/supertonic-3
+Under the voices lie a few CC0 recordings (OpenGameArt, from the copies at https://github.com/zuujis-cc0): the roughness of a real shout under the shouted lines and the breath of a hurt man,
+the ground that answers Jupiter:
+- Male Grunt/Yelling sounds, HaelDB: https://opengameart.org/content/male-gruntyelling-sounds
+- Breathing Tired, mikeask: https://opengameart.org/content/breathing-tired
+- Cave In, StarNinjas: https://opengameart.org/content/cave-in
+- Earthquake and Open sesame, mieki256: https://opengameart.org/content/earthquake-and-open-sesame
+Neither the model nor its code is part of the game.

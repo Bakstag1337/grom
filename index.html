@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Гром над Римом</title>
+<meta name="claude:search" content="Трёхмерный боевик от первого лица для браузера. 1994 год: каскадёр и дальнобойщик Виктор Громов попадает под молнию и приходит в себя в Риме времён Республики, в 52 году до н. э. Его фуру угнал мёртвый легион. Шесть серий: театр Куриона, Форум, Субура, Бычий форум, Большой цирк, Капитолий. Дверь фуры вместо щита, самострел, молнии. Для телефона и компьютера.">
+<meta name="description" content="Каскадёр из 1994 года попал в Древний Рим. Легион мёртв. Гром жив. Боевик в шести сериях для телефона и компьютера.">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0908">
+<meta name="apple-mobile-web-app-title" content="Гром">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+/* First paint, before any script or font: the poster, the name and the progress bar. The rest lives in css/ui.css. */
+:root{--sat:env(safe-area-inset-top,0px);--sar:env(safe-area-inset-right,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--ink:#0b0908;--bone:#f6ecd6;--gold:#ffd98a}
+html,body{margin:0;height:100%;background:var(--ink);color:var(--bone);overflow:hidden;overscroll-behavior:none;position:fixed;inset:0;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none}
+#stage{position:absolute;left:0;top:0;width:100%;height:100%;overflow:hidden;transform-origin:0 0;font:500 16px/1.4 "Fira Cond","Arial Narrow","Roboto Condensed",system-ui,sans-serif}
+#view{position:absolute;inset:0;width:100%;height:100%;display:block}
+.backdrop{position:absolute;inset:0;background:#120c08 linear-gradient(#1a1c22,#4a2a16 48%,#120b07 74%,#0b0806);transition:opacity .6s}
+.backdrop::before{content:"";position:absolute;inset:0;background:url(assets/ui/key_wide.webp) 62% 22%/cover no-repeat}
+@media (orientation:portrait){#stage:not(.is-rotated) .backdrop::before{background:url(assets/ui/key_tall.webp) 30% 40%/cover no-repeat}}
+.screen{position:absolute;inset:0;opacity:0;visibility:hidden}
+.screen.is-on{opacity:1;visibility:visible}
+.scr-loading{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:max(22px,var(--sat)) max(24px,var(--sar)) max(26px,calc(var(--sab) + 12px)) max(24px,var(--sal));background:linear-gradient(#0b080622 50%,#0b0806e6 88%)}
+.load-logo{width:min(78%,520px);flex:1;max-height:46%;background:url(assets/ui/logo_wide.webp) center/contain no-repeat}
+@media (orientation:portrait){#stage:not(.is-rotated) .load-logo{background-image:url(assets/ui/logo_stacked.webp)}}
+.load-box{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px 20px;text-shadow:0 1px 3px #000}
+.load-box p{margin:0}
+.load-label{font-size:19px;text-align:right}
+.load-tip{min-height:2.5em;font-size:19px;line-height:1.25}
+.bar{grid-column:1/-1;height:4px;background:#f6ecd642}
+.bar i{display:block;height:100%;background:var(--bone);transform-origin:0 50%;transform:scaleX(0);transition:transform .25s linear}
+</style>
+<link rel="preload" as="image" href="assets/ui/key_wide.webp" media="(orientation: landscape)">
+<link rel="preload" as="image" href="assets/ui/key_tall.webp" media="(orientation: portrait)">
+<link rel="preload" as="font" type="font/woff2" href="assets/ui/fonts/text-500.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/ui/fonts/display-900.woff2" crossorigin>
+<link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+<div id="stage" class="stage">
+  <canvas id="view" aria-label="Игра «Гром над Римом»"></canvas>
+  <div class="backdrop"></div>
+  <section class="screen scr-loading is-on">
+    <div class="load-logo" role="img" aria-label="Гром над Римом"></div>
+    <div class="load-box">
+      <p class="load-tip"></p>
+      <p class="load-label">Загрузка</p>
+      <div class="bar"><i></i></div>
+    </div>
+  </section>
+</div>
+<noscript><p style="position:fixed;inset:auto 0 40%;text-align:center">Игре нужен JavaScript. Включите его и обновите страницу.</p></noscript>
+<script>
+// Nothing moves under a finger, from the first moment on. js/hold.js takes over when it is there.
+document.addEventListener('touchmove', function (e) { if (!window.holding && e.cancelable) e.preventDefault(); }, { passive: false, capture: true });
+// If the program itself does not arrive, say so instead of showing an endless bar.
+window.bootFailed = function () {
+  if (window.bootDone) return;
+  var label = document.querySelector('.load-label'), tip = document.querySelector('.load-tip');
+  label.textContent = 'Не загрузилось';
+  tip.textContent = 'Проверьте интернет и коснитесь экрана, попробуем ещё раз.';
+  document.querySelector('.scr-loading').addEventListener('click', function () { location.reload(); });
+};
+// a browser too old for this code says so with a syntax error, not with an error of the script tag
+addEventListener('error', function (e) { if (!window.bootDone && e.error instanceof SyntaxError) { bootFailed(); document.querySelector('.load-label').textContent = 'Браузер устарел'; document.querySelector('.load-tip').textContent = 'Обновите iPhone до iOS 16.4 или новее. На Android и на компьютере обновите Chrome.'; } });
+</script>
+<script type="module" src="js/main.js" onerror="bootFailed()"></script>
+</body>
+</html>

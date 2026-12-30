@@ -1,0 +1,911 @@
+{
+ "tufa_grey": {
+  "size": 3.552,
+  "avg": [
+   0.205,
+   0.171,
+   0.131
+  ],
+  "rough": 0.8,
+  "metal": 0,
+  "note": "Grey-brown tufa (cappellaccio, peperino, lapis Gabinus): dry ashlar, 2-foot courses, headers and stretchers",
+  "src": [
+   "Rock041"
+  ],
+  "c": "tufa_grey_c.webp",
+  "nr": "tufa_grey_nr.webp",
+  "m": 3.552
+ },
+ "tufa_yellow": {
+  "size": 3.552,
+  "avg": [
+   0.382,
+   0.297,
+   0.172
+  ],
+  "rough": 0.78,
+  "metal": 0,
+  "note": "Yellow Grotta Oscura tufa of Veii: Servian wall, old podia, weathered ashlar",
+  "src": [
+   "Ground105"
+  ],
+  "c": "tufa_yellow_c.webp",
+  "nr": "tufa_yellow_nr.webp",
+  "m": 3.552
+ },
+ "travertine": {
+  "size": 2.4,
+  "avg": [
+   0.585,
+   0.509,
+   0.387
+  ],
+  "rough": 0.61,
+  "metal": 0,
+  "note": "Dressed travertine (lapis Tiburtinus), pores in thin seams, faint chisel strokes: steps, sills, bases, capitals, slabs",
+  "src": [
+   "Travertine009",
+   "Travertine003",
+   "Concrete034",
+   "Plaster006"
+  ],
+  "c": "travertine_c.webp",
+  "nr": "travertine_nr.webp",
+  "m": 2.4
+ },
+ "stucco_white": {
+  "size": 3.0,
+  "avg": [
+   0.631,
+   0.579,
+   0.477
+  ],
+  "rough": 0.8,
+  "metal": 0,
+  "note": "White lime stucco, worn, rain-streaked",
+  "src": [
+   "Plaster006",
+   "Concrete034",
+   "PaintedPlaster015"
+  ],
+  "c": "stucco_white_c.webp",
+  "nr": "stucco_white_nr.webp",
+  "m": 3.0
+ },
+ "timber": {
+  "size": 4.0,
+  "avg": [
+   0.298,
+   0.224,
+   0.141
+  ],
+  "metal": 0,
+  "sheet": "U along the grain; strips: tools/levellib.py BOARDS, BEAMS, ENDS (pine, oak, tar)",
+  "dust": "#b99c72",
+  "boards": {
+   "pine": [
+    [
+     0.00146,
+     0.05713
+    ],
+    [
+     0.06006,
+     0.11572
+    ],
+    [
+     0.11865,
+     0.17432
+    ],
+    [
+     0.17725,
+     0.23291
+    ]
+   ],
+   "oak": [
+    [
+     0.23584,
+     0.2915
+    ],
+    [
+     0.29443,
+     0.3501
+    ],
+    [
+     0.35303,
+     0.40869
+    ]
+   ],
+   "tar": [
+    [
+     0.41162,
+     0.46729
+    ],
+    [
+     0.47021,
+     0.52588
+    ]
+   ]
+  },
+  "beams": {
+   "pine": [
+    [
+     0.52881,
+     0.63916
+    ]
+   ],
+   "oak": [
+    [
+     0.64209,
+     0.75244
+    ]
+   ],
+   "tar": [
+    [
+     0.75537,
+     0.86572
+    ]
+   ]
+  },
+  "ends": [
+   [
+    0.00293,
+    0.12207,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.12793,
+    0.24707,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.25293,
+    0.37207,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.37793,
+    0.49707,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.50293,
+    0.62207,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.62793,
+    0.74707,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.75293,
+    0.87207,
+    0.87012,
+    0.98926
+   ],
+   [
+    0.87793,
+    0.99707,
+    0.87012,
+    0.98926
+   ]
+  ],
+  "src": [
+   "Planks001",
+   "Planks003",
+   "Wood059",
+   "Wood062",
+   "Wood063",
+   "TreeEnd001",
+   "TreeEnd002",
+   "TreeEnd003",
+   "TreeEnd004",
+   "TreeEnd005"
+  ]
+ },
+ "sand": {
+  "size": 3.0,
+  "avg": [
+   0.58,
+   0.446,
+   0.293
+  ],
+  "metal": 0,
+  "note": "trodden arena sand with footprints",
+  "src": [
+   "Ground080",
+   "Ground054"
+  ]
+ },
+ "straw": {
+  "size": 2.2,
+  "avg": [
+   0.284,
+   0.194,
+   0.104
+  ],
+  "metal": 0,
+  "note": "trodden earth with chopped straw",
+  "src": [
+   "see source/notes/goods-CREDITS.txt"
+  ]
+ },
+ "iron": {
+  "size": 1.0,
+  "avg": [
+   0.471,
+   0.432,
+   0.398
+  ],
+  "metal": 0.85,
+  "reflect": true,
+  "note": "neutral grey: tint with vertex colours to iron, bronze or gilding",
+  "src": [
+   "Metal024"
+  ]
+ },
+ "cloth": {
+  "size": 1.0,
+  "avg": [
+   0.611,
+   0.543,
+   0.424
+  ],
+  "metal": 0,
+  "note": "Undyed linen and wool: awnings, washing, sacks (tint with vertex colour)",
+  "src": [
+   "Fabric026"
+  ],
+  "c": "cloth_c.webp",
+  "nr": "cloth_nr.webp",
+  "m": 1.0,
+  "rough": 0.95
+ },
+ "rope": {
+  "size": 0.25,
+  "avg": [
+   0.473,
+   0.319,
+   0.143
+  ],
+  "metal": 0,
+  "src": [
+   "Rope001"
+  ]
+ },
+ "stucco_ochre": {
+  "size": 3.0,
+  "avg": [
+   0.504,
+   0.328,
+   0.14
+  ],
+  "rough": 0.8,
+  "metal": 0,
+  "note": "Yellow-ochre lime stucco",
+  "src": [
+   "Plaster006",
+   "Concrete034",
+   "PaintedPlaster015"
+  ],
+  "c": "stucco_ochre_c.webp",
+  "nr": "stucco_ochre_nr.webp",
+  "m": 3.0
+ },
+ "stucco_red": {
+  "size": 3.0,
+  "avg": [
+   0.271,
+   0.047,
+   0.026
+  ],
+  "rough": 0.8,
+  "metal": 0,
+  "note": "Dark red (rubrica) stucco: socles of walls and lower thirds of columns",
+  "src": [
+   "Plaster006",
+   "Concrete034",
+   "PaintedPlaster015"
+  ],
+  "c": "stucco_red_c.webp",
+  "nr": "stucco_red_nr.webp",
+  "m": 3.0
+ },
+ "stucco_peel": {
+  "size": 3.0,
+  "avg": [
+   0.543,
+   0.456,
+   0.323
+  ],
+  "rough": 0.88,
+  "metal": 0,
+  "note": "Cream stucco fallen off in sheets over opus incertum: tenements and back walls (tint with vertex colour)",
+  "src": [
+   "Plaster006",
+   "Concrete034",
+   "Rock041",
+   "Ground060"
+  ],
+  "c": "stucco_peel_c.webp",
+  "nr": "stucco_peel_nr.webp",
+  "m": 3.0
+ },
+ "incertum": {
+  "size": 2.4,
+  "avg": [
+   0.25,
+   0.204,
+   0.142
+  ],
+  "rough": 0.9,
+  "metal": 0,
+  "note": "Opus incertum: small irregular tufa stones in mortar, the common concrete facing of 150 to 50 BC",
+  "src": [
+   "Rock041",
+   "Rock042L",
+   "Rock045",
+   "Rock049",
+   "Ground060",
+   "Concrete034"
+  ],
+  "c": "incertum_c.webp",
+  "nr": "incertum_nr.webp",
+  "m": 2.4
+ },
+ "mudbrick": {
+  "size": 2.4,
+  "avg": [
+   0.302,
+   0.187,
+   0.101
+  ],
+  "rough": 0.95,
+  "metal": 0,
+  "note": "Sun-dried brick (lateres crudi, 1.5 foot) in clay mortar with chopped straw, washed out by rain",
+  "src": [
+   "Ground088",
+   "Ground071"
+  ],
+  "c": "mudbrick_c.webp",
+  "nr": "mudbrick_nr.webp",
+  "m": 2.4
+ },
+ "wood_old": {
+  "size": 1.6,
+  "avg": [
+   0.187,
+   0.136,
+   0.09
+  ],
+  "rough": 0.78,
+  "metal": 0,
+  "note": "Weathered oak and fir: vertical boards of 0.2 m with rubbed edges, nails and drying cracks, grain up the image; beams use one board",
+  "src": [
+   "Planks001",
+   "Planks002",
+   "Planks003",
+   "Planks005",
+   "TreeEnd002"
+  ],
+  "c": "wood_old_c.webp",
+  "nr": "wood_old_nr.webp",
+  "m": 1.6
+ },
+ "roof_tiles": {
+  "size": 2.664,
+  "avg": [
+   0.283,
+   0.131,
+   0.073
+  ],
+  "rough": 0.87,
+  "metal": 0,
+  "note": "Tegulae and imbrices, terracotta, sooty, with lichen and moss; image up = up the slope; 6 tile columns of 0.44 m, 5 rows",
+  "src": [
+   "Clay005",
+   "Ground060",
+   "Concrete036"
+  ],
+  "c": "roof_tiles_c.webp",
+  "nr": "roof_tiles_nr.webp",
+  "m": 2.664
+ },
+ "basalt": {
+  "size": 4.0,
+  "avg": [
+   0.107,
+   0.101,
+   0.099
+  ],
+  "rough": 0.74,
+  "metal": 0,
+  "note": "Polygonal basalt street paving (silex), .35 to .95 m, crowns worn smooth, dark earth with straw and gravel in the joints",
+  "src": [
+   "Rock002",
+   "Rock005",
+   "Rock050",
+   "Rock032",
+   "Ground103"
+  ],
+  "c": "basalt_c.webp",
+  "nr": "basalt_nr.webp",
+  "m": 4.0
+ },
+ "tufa_block": {
+  "size": 1.6,
+  "avg": [
+   0.345,
+   0.259,
+   0.146
+  ],
+  "metal": 0,
+  "note": "face of a single rough-dressed block, no joints",
+  "src": [
+   "Rock042S",
+   "Rock003"
+  ]
+ },
+ "foliage": {
+  "c": "foliage_c.webp",
+  "nr": "foliage_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.1,
+   0.14,
+   0.05
+  ],
+  "rough": 0.72,
+  "metal": 0,
+  "alpha": true,
+  "note": "Leaf cards (RGBA; rectangles LEAVES in tools/city_plants.py): alpha test at 0.4, two-sided",
+  "src": [
+   "drawn"
+  ]
+ },
+ "decals": {
+  "c": "decals_c.webp",
+  "nr": "decals_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.4,
+   0.3,
+   0.25
+  ],
+  "rough": 0.88,
+  "metal": 0,
+  "alpha": true,
+  "note": "Painted notices, Lares painting, soot, streaks, cracks (RGBA; rectangles DECALS in tools/city_plants.py): blended, polygon offset",
+  "src": [
+   "drawn; font Forum, OFL"
+  ]
+ },
+ "tufa_plain": {
+  "c": "tufa_plain_c.webp",
+  "nr": "tufa_plain_nr.webp",
+  "m": 2.0,
+  "size": 2.0,
+  "avg": [
+   0.273,
+   0.225,
+   0.17
+  ],
+  "rough": 0.78,
+  "metal": 0,
+  "note": "Dressed grey-brown tufa without joints: columns, mouldings, sills, blocks",
+  "src": [
+   "Rock041"
+  ]
+ },
+ "terracotta": {
+  "c": "terracotta_c.webp",
+  "nr": "terracotta_nr.webp",
+  "m": 1.2,
+  "size": 1.2,
+  "avg": [
+   0.472,
+   0.189,
+   0.094
+  ],
+  "rough": 0.72,
+  "metal": 0,
+  "note": "Plain fired clay with rings of the wheel, lime bloom and small chips: jars, eaves tiles, plaques (tint for paint)",
+  "src": [
+   "Concrete034",
+   "Plaster006",
+   "Ground054"
+  ]
+ },
+ "bronze": {
+  "c": "bronze_c.webp",
+  "nr": "bronze_nr.webp",
+  "m": 1.5,
+  "size": 1.5,
+  "avg": [
+   0.171,
+   0.101,
+   0.038
+  ],
+  "rough": 0.49,
+  "metal": 1,
+  "note": "Old statue bronze, brown with verdigris streaks",
+  "src": [
+   "Metal025"
+  ]
+ },
+ "marble": {
+  "c": "marble_c.webp",
+  "nr": "marble_nr.webp",
+  "m": 2.4,
+  "size": 2.4,
+  "avg": [
+   0.773,
+   0.72,
+   0.614
+  ],
+  "rough": 0.43,
+  "metal": 0,
+  "note": "White Pentelic marble, grey veins, honey-toned by weather",
+  "src": [
+   "Marble001",
+   "Marble004",
+   "Concrete034"
+  ]
+ },
+ "slabs": {
+  "c": "slabs_c.webp",
+  "nr": "slabs_nr.webp",
+  "m": 4.8,
+  "size": 4.8,
+  "avg": [
+   0.416,
+   0.351,
+   0.256
+  ],
+  "rough": 0.71,
+  "metal": 0,
+  "note": "Travertine and light tufa paving slabs of the squares and porticoes: broken and sunken corners, a few cracked through, earth in the joints",
+  "src": [
+   "Concrete036",
+   "Concrete035",
+   "Concrete034",
+   "Travertine009",
+   "Travertine003",
+   "Rock042L",
+   "Rock004",
+   "Plaster006",
+   "Ground103"
+  ]
+ },
+ "earth": {
+  "c": "earth_c.webp",
+  "nr": "earth_nr.webp",
+  "m": 3.0,
+  "size": 3.0,
+  "avg": [
+   0.298,
+   0.211,
+   0.124
+  ],
+  "rough": 0.91,
+  "metal": 0,
+  "note": "Packed earth of lanes and yards: hard crust, broken in places, small stones",
+  "src": [
+   "Ground103",
+   "Ground005",
+   "Ground012"
+  ]
+ },
+ "cliff": {
+  "c": "cliff_c.webp",
+  "nr": "cliff_nr.webp",
+  "m": 9.0,
+  "size": 9.0,
+  "avg": [
+   0.275,
+   0.206,
+   0.119
+  ],
+  "rough": 0.93,
+  "metal": 0,
+  "note": "Weathered tufa cliff with ledges and weeds",
+  "src": [
+   "Rock044",
+   "Rock048"
+  ]
+ },
+ "scrub": {
+  "c": "scrub_c.webp",
+  "nr": "scrub_nr.webp",
+  "m": 5.0,
+  "size": 5.0,
+  "avg": [
+   0.202,
+   0.175,
+   0.074
+  ],
+  "rough": 0.95,
+  "metal": 0,
+  "note": "Dry grass, weeds and bare earth of slopes and river banks",
+  "src": [
+   "Ground074",
+   "Ground037",
+   "Ground073"
+  ]
+ },
+ "orna": {
+  "c": "orna_c.webp",
+  "nr": "orna_nr.webp",
+  "m": 2.0,
+  "size": 2.0,
+  "avg": [
+   0.447,
+   0.334,
+   0.226
+  ],
+  "rough": 0.79,
+  "metal": 0,
+  "note": "Trim sheet of Italic ornament (rows in tools/city_orna.py ROWS): revetment plaques, sima, meander, egg and dart, garland and Doric friezes, antefix heads, flat paints",
+  "src": [
+   "MakeHuman base (heads)",
+   "Clay006",
+   "Ground060"
+  ]
+ },
+ "linen": {
+  "size": 1.8,
+  "avg": [
+   0.629,
+   0.573,
+   0.472
+  ],
+  "metal": 0,
+  "note": "undyed weave in sewn widths: dye with vertex colours",
+  "src": [
+   "Fabric066"
+  ]
+ },
+ "cinders": {
+  "c": "cinders_c.webp",
+  "nr": "cinders_nr.webp",
+  "m": 3.0,
+  "size": 3.0,
+  "avg": [
+   0.181,
+   0.149,
+   0.112
+  ],
+  "rough": 0.91,
+  "metal": 0,
+  "note": "Trodden ash and litter on dirt: a torn film of grey powder, crumbs of charcoal, burnt splinters (second layer of a paving, or floor of a burnt room)",
+  "src": [
+   "PolyHaven burned_ground_01",
+   "Ground103",
+   "Ground012"
+  ]
+ },
+ "charred": {
+  "c": "charred_c.webp",
+  "nr": "charred_nr.webp",
+  "m": 1.6,
+  "size": 1.6,
+  "avg": [
+   0.018,
+   0.016,
+   0.015
+  ],
+  "rough": 0.65,
+  "metal": 0,
+  "note": "Burnt timber: long cracked blocks of char along the grain (image up), ash on the crests, scorched brown wood; fields of .24 to .38 m, the first one takes the beams",
+  "src": [
+   "Bark001",
+   "drawn"
+  ]
+ },
+ "stucco_old": {
+  "c": "stucco_old_c.webp",
+  "nr": "stucco_old_nr.webp",
+  "m": 3.0,
+  "size": 3.0,
+  "avg": [
+   0.655,
+   0.601,
+   0.495
+  ],
+  "rough": 0.8,
+  "metal": 0,
+  "note": "White lime stucco, worn and rain-streaked, even enough for walls of 20 m (soot and stains come from vertex colours)",
+  "src": [
+   "Plaster006",
+   "Concrete034",
+   "PaintedPlaster015"
+  ]
+ },
+ "incertum_old": {
+  "c": "incertum_old_c.webp",
+  "nr": "incertum_old_nr.webp",
+  "m": 2.1,
+  "size": 2.1,
+  "avg": [
+   0.314,
+   0.258,
+   0.18
+  ],
+  "rough": 0.92,
+  "metal": 0,
+  "note": "Opus incertum of a poor house: small tufa, half under lime wash (subura)",
+  "src": [
+   "Rock041",
+   "Rock042L",
+   "Rock045",
+   "Rock049",
+   "Ground060",
+   "Concrete034"
+  ]
+ },
+ "stucco_fall": {
+  "c": "stucco_fall_c.webp",
+  "nr": "stucco_fall_nr.webp",
+  "m": 5.4,
+  "size": 5.4,
+  "avg": [
+   0.501,
+   0.429,
+   0.31
+  ],
+  "rough": 0.88,
+  "metal": 0,
+  "note": "Lime plaster of a craticium wall on 5.4 m: a few sheets fallen down to reed and mud, hair cracks along the hidden posts (tint with vertex colour; subura)",
+  "src": [
+   "Plaster006",
+   "Concrete034",
+   "Ground060",
+   "Ground071"
+  ]
+ },
+ "gilt_tiles": {
+  "c": "gilt_tiles_c.webp",
+  "nr": "gilt_tiles_nr.webp",
+  "m": 2.664,
+  "size": 2.664,
+  "avg": [
+   0.792,
+   0.467,
+   0.112
+  ],
+  "rough": 0.37,
+  "metal": 1,
+  "note": "Gilded bronze roof tiles, leaf worn to brown metal in the hollows (relief of roof_tiles, use metal .8)",
+  "src": [
+   "Clay006",
+   "Ground060",
+   "drawn"
+  ]
+ },
+ "things": {
+  "c": "things_c.webp",
+  "nr": "things_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.183,
+   0.125,
+   0.073
+  ],
+  "rough": 1,
+  "metal": 1,
+  "masked": true,
+  "note": "Goods, vessels, carts, wheels, heaps and parts of barricades in one picture (tools/things_build.py)",
+  "src": [
+   "Bark001",
+   "Concrete031",
+   "Fabric030",
+   "Ground037",
+   "Metal025",
+   "Metal034",
+   "Planks001",
+   "Planks003",
+   "Planks005",
+   "Planks006",
+   "Plaster006",
+   "Rock041",
+   "TreeEnd002",
+   "TreeEnd003",
+   "TreeEnd004",
+   "Wood059",
+   "Wood062",
+   "Wood063",
+   "Wood073"
+  ]
+ },
+ "joinery": {
+  "c": "joinery_c.webp",
+  "nr": "joinery_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.218,
+   0.155,
+   0.101
+  ],
+  "rough": 1,
+  "metal": 1,
+  "masked": true,
+  "note": "Shutters, doors, shop fronts, lattices, railings, brackets, beam ends and lamps in one picture (tools/joinery_build.py)",
+  "src": [
+   "Planks003",
+   "Planks004",
+   "Planks005",
+   "Planks021",
+   "Wood046"
+  ]
+ },
+ "bronzes": {
+  "c": "bronzes_c.webp",
+  "nr": "bronzes_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.12,
+   0.082,
+   0.043
+  ],
+  "rough": 1,
+  "metal": 1,
+  "masked": true,
+  "note": "Statues with their own relief and patina in one picture (tools/bronzes_build.py)",
+  "src": []
+ },
+ "scans": {
+  "c": "scans_c.webp",
+  "nr": "scans_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.327,
+   0.256,
+   0.186
+  ],
+  "rough": 1,
+  "metal": 1,
+  "masked": true,
+  "note": "Scanned statues, heads, vessels, chests, baskets, furniture and stones in one picture (tools/scans_build.py)",
+  "src": []
+ },
+ "goods": {
+  "c": "goods_c.webp",
+  "nr": "goods_nr.webp",
+  "m": 1,
+  "size": 1,
+  "avg": [
+   0.279,
+   0.217,
+   0.141
+  ],
+  "rough": 1,
+  "metal": 1,
+  "masked": true,
+  "note": "Cargo, straw, nets, stone blocks, camp gear in one picture (tools/goods_build.py); alpha of the colour: holes of straw, nets and leaves (material goods_cut, alphaTest .4)",
+  "src": [
+   "Bark001",
+   "Concrete034",
+   "Fabric030",
+   "Ground071",
+   "Marble012",
+   "Planks001",
+   "Rock041",
+   "TreeEnd002",
+   "TreeEnd004",
+   "Wood059",
+   "Wood063"
+  ]
+ }
+}

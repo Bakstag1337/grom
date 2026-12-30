@@ -1,0 +1,18 @@
+{
+ "run_carry": {
+  "dur": 0.667,
+  "loop": true,
+  "hit": null,
+  "vel": 8.05
+ },
+ "idle": {
+  "dur": 1.8,
+  "loop": true,
+  "hit": null
+ },
+ "spawn_ground": {
+  "dur": 1.967,
+  "loop": false,
+  "hit": null
+ }
+}

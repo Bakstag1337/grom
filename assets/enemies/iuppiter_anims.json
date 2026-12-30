@@ -1,0 +1,53 @@
+{
+ "idle": {
+  "dur": 4.0,
+  "loop": true,
+  "hit": null
+ },
+ "walk": {
+  "dur": 2.167,
+  "loop": true,
+  "hit": null,
+  "vel": 0.737
+ },
+ "slam": {
+  "dur": 3.4,
+  "loop": false,
+  "hit": 1.733
+ },
+ "stomp": {
+  "dur": 2.5,
+  "loop": false,
+  "hit": 1.467
+ },
+ "sweep": {
+  "dur": 3.133,
+  "loop": false,
+  "hit": 1.467
+ },
+ "roar": {
+  "dur": 3.2,
+  "loop": false,
+  "hit": 1.2
+ },
+ "throw_fire": {
+  "dur": 2.7,
+  "loop": false,
+  "hit": 1.333
+ },
+ "kneel": {
+  "dur": 2.2,
+  "loop": false,
+  "hit": 0.8
+ },
+ "boss_death": {
+  "dur": 4.0,
+  "loop": false,
+  "hit": null
+ },
+ "spawn_ground": {
+  "dur": 1.967,
+  "loop": false,
+  "hit": null
+ }
+}

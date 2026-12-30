@@ -1,0 +1,87 @@
+{
+ "idle": {
+  "dur": 3.0,
+  "loop": true,
+  "hit": null
+ },
+ "walk": {
+  "dur": 0.933,
+  "loop": true,
+  "hit": null,
+  "vel": 1.95
+ },
+ "run": {
+  "dur": 0.633,
+  "loop": true,
+  "hit": null,
+  "vel": 4.6
+ },
+ "strafe_l": {
+  "dur": 0.6,
+  "loop": true,
+  "hit": null,
+  "vel": 2.25
+ },
+ "strafe_r": {
+  "dur": 0.6,
+  "loop": true,
+  "hit": null,
+  "vel": 2.25
+ },
+ "back": {
+  "dur": 0.833,
+  "loop": true,
+  "hit": null,
+  "vel": 2.1
+ },
+ "attack_a": {
+  "dur": 1.2,
+  "loop": false,
+  "hit": 0.567
+ },
+ "attack_b": {
+  "dur": 1.2,
+  "loop": false,
+  "hit": 0.533
+ },
+ "attack_run": {
+  "dur": 1.533,
+  "loop": false,
+  "hit": 0.733
+ },
+ "taunt": {
+  "dur": 1.9,
+  "loop": false,
+  "hit": 0.933
+ },
+ "stagger": {
+  "dur": 1.6,
+  "loop": true,
+  "hit": null
+ },
+ "hit_a": {
+  "dur": 0.5,
+  "loop": false,
+  "hit": null
+ },
+ "hit_b": {
+  "dur": 0.567,
+  "loop": false,
+  "hit": null
+ },
+ "death_a": {
+  "dur": 1.7,
+  "loop": false,
+  "hit": null
+ },
+ "death_b": {
+  "dur": 2.0,
+  "loop": false,
+  "hit": null
+ },
+ "spawn_ground": {
+  "dur": 2.333,
+  "loop": false,
+  "hit": null
+ }
+}

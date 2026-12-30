@@ -1,0 +1,103 @@
+{
+ "stand": {
+  "dur": 0.1,
+  "loop": false,
+  "hit": null
+ },
+ "watch": {
+  "dur": 0.1,
+  "loop": false,
+  "hit": null
+ },
+ "wake": {
+  "dur": 3.357,
+  "loop": false,
+  "hit": null
+ },
+ "leap": {
+  "dur": 1.5,
+  "loop": false,
+  "hit": 1.0
+ },
+ "idle": {
+  "dur": 3.6,
+  "loop": true,
+  "hit": null
+ },
+ "walk": {
+  "dur": 0.969,
+  "loop": true,
+  "hit": null,
+  "vel": 2.4
+ },
+ "trot": {
+  "dur": 0.706,
+  "loop": true,
+  "hit": null,
+  "vel": 5.2
+ },
+ "run": {
+  "dur": 0.48,
+  "loop": true,
+  "hit": null,
+  "vel": 11.0
+ },
+ "pass": {
+  "dur": 0.48,
+  "loop": true,
+  "hit": 0.24,
+  "vel": 11.0
+ },
+ "throw": {
+  "dur": 2.4,
+  "loop": false,
+  "hit": 0.86,
+  "vel": 11.0
+ },
+ "charge": {
+  "dur": 0.42,
+  "loop": true,
+  "hit": null,
+  "vel": 17.0
+ },
+ "paw": {
+  "dur": 1.188,
+  "loop": true,
+  "hit": 0.36
+ },
+ "rear": {
+  "dur": 2.0,
+  "loop": false,
+  "hit": 1.2
+ },
+ "roar": {
+  "dur": 2.0,
+  "loop": false,
+  "hit": 0.9
+ },
+ "turn": {
+  "dur": 1.062,
+  "loop": false,
+  "hit": null
+ },
+ "kneel": {
+  "dur": 5.389,
+  "loop": false,
+  "hit": 0.8
+ },
+ "crash": {
+  "dur": 3.0,
+  "loop": false,
+  "hit": null
+ },
+ "stagger": {
+  "dur": 1.594,
+  "loop": false,
+  "hit": null
+ },
+ "death": {
+  "dur": 3.607,
+  "loop": false,
+  "hit": null
+ }
+}

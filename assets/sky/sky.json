@@ -1,0 +1,1 @@
+{"sun":{"range":12.0,"sunEl":37.5,"source":"DaySkyHDRI006B"},"storm":{"range":2.0,"sunEl":null,"source":"EveningSkyHDRI045B"},"eclipse":{"range":7.0,"sunEl":37.5,"source":"DaySkyHDRI060B"},"dusk":{"range":5.0,"sunEl":null,"source":"EveningSkyHDRI046B"},"circus":{"range":2.0,"sunEl":40,"source":"DaySkyHDRI054B"}}
